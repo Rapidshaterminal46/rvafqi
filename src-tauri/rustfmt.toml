@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# 2-space indent and 120 columns, like the TypeScript (.prettierrc)
+tab_spaces = 2
+max_width = 120
